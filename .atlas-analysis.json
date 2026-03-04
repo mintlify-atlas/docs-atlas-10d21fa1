@@ -1,0 +1,192 @@
+{
+  "projectType": "data-platform",
+  "projectName": "Public APIs",
+  "projectDescription": "A collective list of free APIs for software and web development",
+  "theme": "sequoia",
+  "primaryColor": "#0454cc",
+  "lightColor": "#7cace4",
+  "darkColor": "#24344c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "contributing"
+            ]
+          },
+          {
+            "group": "Using the Directory",
+            "pages": [
+              "guides/search",
+              "guides/authentication",
+              "guides/cors"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Categories",
+        "groups": [
+          {
+            "group": "Development & Tools",
+            "pages": [
+              "categories/development",
+              "categories/programming",
+              "categories/continuous-integration",
+              "categories/cloud-storage"
+            ]
+          },
+          {
+            "group": "Data & Analytics",
+            "pages": [
+              "categories/open-data",
+              "categories/machine-learning",
+              "categories/science-math",
+              "categories/text-analysis"
+            ]
+          },
+          {
+            "group": "Business & Finance",
+            "pages": [
+              "categories/business",
+              "categories/finance",
+              "categories/cryptocurrency",
+              "categories/currency-exchange"
+            ]
+          },
+          {
+            "group": "Communication & Social",
+            "pages": [
+              "categories/social",
+              "categories/email",
+              "categories/news"
+            ]
+          },
+          {
+            "group": "Media & Entertainment",
+            "pages": [
+              "categories/entertainment",
+              "categories/games-comics",
+              "categories/anime",
+              "categories/music",
+              "categories/video",
+              "categories/photography"
+            ]
+          },
+          {
+            "group": "Location & Travel",
+            "pages": [
+              "categories/geocoding",
+              "categories/transportation",
+              "categories/weather",
+              "categories/tracking"
+            ]
+          },
+          {
+            "group": "Information & Reference",
+            "pages": [
+              "categories/books",
+              "categories/dictionaries",
+              "categories/animals",
+              "categories/calendar",
+              "categories/government"
+            ]
+          },
+          {
+            "group": "Security & Validation",
+            "pages": [
+              "categories/security",
+              "categories/anti-malware",
+              "categories/authentication-authorization",
+              "categories/data-validation"
+            ]
+          },
+          {
+            "group": "Specialized",
+            "pages": [
+              "categories/blockchain",
+              "categories/health",
+              "categories/sports-fitness",
+              "categories/food-drink",
+              "categories/shopping",
+              "categories/vehicle",
+              "categories/art-design"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Community",
+            "pages": [
+              "resources/discord",
+              "resources/github",
+              "resources/apilayer"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "resources/api-standards",
+              "resources/validation",
+              "resources/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Curated collection of 1000+ free public APIs",
+    "Organized by 50+ categories",
+    "Detailed metadata (Auth, HTTPS, CORS support)",
+    "Community-driven validation and updates",
+    "Comprehensive search and filtering capabilities"
+  ],
+  "publicApiSurface": [
+    "Animals APIs",
+    "Anime APIs",
+    "Anti-Malware APIs",
+    "Art & Design APIs",
+    "Authentication & Authorization APIs",
+    "Blockchain APIs",
+    "Books APIs",
+    "Business APIs",
+    "Calendar APIs",
+    "Cloud Storage & File Sharing APIs",
+    "Continuous Integration APIs",
+    "Cryptocurrency APIs",
+    "Currency Exchange APIs",
+    "Data Validation APIs",
+    "Development APIs",
+    "Dictionaries APIs",
+    "Email APIs",
+    "Entertainment APIs",
+    "Environment APIs",
+    "Finance APIs",
+    "Food & Drink APIs",
+    "Games & Comics APIs",
+    "Geocoding APIs",
+    "Government APIs",
+    "Health APIs",
+    "Machine Learning APIs",
+    "Music APIs",
+    "News APIs",
+    "Open Data APIs",
+    "Photography APIs",
+    "Programming APIs",
+    "Science & Math APIs",
+    "Security APIs",
+    "Social APIs",
+    "Sports & Fitness APIs",
+    "Transportation APIs",
+    "Weather APIs"
+  ]
+}
