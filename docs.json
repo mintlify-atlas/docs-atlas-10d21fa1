@@ -56,7 +56,8 @@
               "categories/development",
               "categories/programming",
               "categories/continuous-integration",
-              "categories/cloud-storage"
+              "categories/cloud-storage",
+              "categories/documents-productivity"
             ]
           },
           {
@@ -65,7 +66,8 @@
               "categories/open-data",
               "categories/machine-learning",
               "categories/science-math",
-              "categories/text-analysis"
+              "categories/text-analysis",
+              "categories/test-data"
             ]
           },
           {
@@ -74,7 +76,8 @@
               "categories/business",
               "categories/finance",
               "categories/cryptocurrency",
-              "categories/currency-exchange"
+              "categories/currency-exchange",
+              "categories/jobs"
             ]
           },
           {
@@ -82,7 +85,8 @@
             "pages": [
               "categories/social",
               "categories/email",
-              "categories/news"
+              "categories/news",
+              "categories/phone"
             ]
           },
           {
@@ -93,7 +97,8 @@
               "categories/anime",
               "categories/music",
               "categories/video",
-              "categories/photography"
+              "categories/photography",
+              "categories/events"
             ]
           },
           {
@@ -102,7 +107,8 @@
               "categories/geocoding",
               "categories/transportation",
               "categories/weather",
-              "categories/tracking"
+              "categories/tracking",
+              "categories/environment"
             ]
           },
           {
@@ -112,7 +118,9 @@
               "categories/dictionaries",
               "categories/animals",
               "categories/calendar",
-              "categories/government"
+              "categories/government",
+              "categories/patent",
+              "categories/personality"
             ]
           },
           {
@@ -133,7 +141,9 @@
               "categories/food-drink",
               "categories/shopping",
               "categories/vehicle",
-              "categories/art-design"
+              "categories/art-design",
+              "categories/open-source-projects",
+              "categories/url-shorteners"
             ]
           }
         ]
