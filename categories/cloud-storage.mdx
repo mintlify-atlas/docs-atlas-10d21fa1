@@ -1,0 +1,183 @@
+---
+title: 'Cloud Storage & File Sharing APIs'
+description: 'APIs for file storage, sharing, and management across various cloud platforms'
+icon: 'cloud'
+---
+
+Integrate cloud storage and file sharing capabilities into your applications with these powerful APIs.
+
+## Available Cloud Storage & File Sharing APIs
+
+| API | Description | Auth | HTTPS | CORS |
+|:---|:---|:---|:---|:---|
+| [AnonFiles](https://anonfiles.com/docs/api) | Upload and share your files anonymously | No | Yes | Unknown |
+| [BayFiles](https://bayfiles.com/docs/api) | Upload and share your files | No | Yes | Unknown |
+| [Box](https://developer.box.com/) | File Sharing and Storage | `OAuth` | Yes | Unknown |
+| [ddownload](https://ddownload.com/api) | File Sharing and Storage | `apiKey` | Yes | Unknown |
+| [Dropbox](https://www.dropbox.com/developers) | File Sharing and Storage | `OAuth` | Yes | Unknown |
+| [File.io](https://www.file.io) | Super simple file sharing, convenient, anonymous and secure | No | Yes | Unknown |
+| [Filestack](https://www.filestack.com) | Filestack File Uploader & File Upload API | `apiKey` | Yes | Unknown |
+| [GoFile](https://gofile.io/api) | Unlimited size file uploads for free | `apiKey` | Yes | Unknown |
+| [Google Drive](https://developers.google.com/drive/) | File Sharing and Storage | `OAuth` | Yes | Unknown |
+| [Gyazo](https://gyazo.com/api/docs) | Save & Share screen captures instantly | `apiKey` | Yes | Unknown |
+| [Imgbb](https://api.imgbb.com/) | Simple and quick private image sharing | `apiKey` | Yes | Unknown |
+| [OneDrive](https://developer.microsoft.com/onedrive) | File Sharing and Storage | `OAuth` | Yes | Unknown |
+| [Pantry](https://getpantry.cloud/) | Free JSON storage for small projects | No | Yes | Yes |
+| [Pastebin](https://pastebin.com/doc_api) | Plain Text Storage | `apiKey` | Yes | Unknown |
+| [Pinata](https://docs.pinata.cloud/) | IPFS Pinning Services API | `apiKey` | Yes | Unknown |
+| [Quip](https://quip.com/dev/automation/documentation) | File Sharing and Storage for groups | `apiKey` | Yes | Yes |
+| [Storj](https://docs.storj.io/dcs/) | Decentralized Open-Source Cloud Storage | `apiKey` | Yes | Unknown |
+| [The Null Pointer](https://0x0.st) | No-bullshit file hosting and URL shortening service | No | Yes | Unknown |
+| [Web3 Storage](https://web3.storage/) | File Sharing and Storage for Free with 1TB Space | `apiKey` | Yes | Yes |
+
+## Platform Comparison
+
+<CardGroup cols={3}>
+  <Card title="Enterprise Solutions" icon="building">
+    **Box, Dropbox, Google Drive, OneDrive**
+    
+    Full-featured platforms with OAuth authentication, extensive APIs, and enterprise-grade security.
+  </Card>
+  <Card title="Developer-Friendly" icon="code">
+    **Filestack, Pantry, Web3 Storage**
+    
+    Simple APIs designed for quick integration with generous free tiers.
+  </Card>
+  <Card title="Anonymous Sharing" icon="mask">
+    **AnonFiles, File.io, The Null Pointer**
+    
+    No-registration file sharing with focus on privacy and simplicity.
+  </Card>
+</CardGroup>
+
+## Popular Use Cases
+
+### File Upload & Management
+```javascript
+// Example: Upload file to Dropbox
+const uploadFile = async (file) => {
+  const response = await fetch('https://content.dropboxapi.com/2/files/upload', {
+    method: 'POST',
+    headers: {
+      'Authorization': 'Bearer YOUR_ACCESS_TOKEN',
+      'Content-Type': 'application/octet-stream',
+      'Dropbox-API-Arg': JSON.stringify({
+        path: '/test.txt',
+        mode: 'add'
+      })
+    },
+    body: file
+  });
+  return response.json();
+};
+```
+
+### Image Hosting
+Services like **Imgbb** and **Gyazo** specialize in image hosting with simple upload APIs:
+- Direct image URLs
+- Automatic image optimization
+- CDN delivery
+- Embedding support
+
+### Decentralized Storage
+**Storj** and **Web3 Storage** offer decentralized alternatives:
+- IPFS integration
+- No single point of failure
+- Enhanced privacy
+- Censorship resistance
+
+## Feature Comparison
+
+| Feature | Box/Dropbox | Google Drive | File.io | Web3 Storage |
+|---------|-------------|--------------|---------|---------------|
+| Max File Size | 5GB+ | 5TB | 100GB | Unlimited |
+| Free Storage | 10GB | 15GB | N/A | 1TB |
+| OAuth Support | Yes | Yes | No | No |
+| API Rate Limit | High | High | Medium | Medium |
+| File Expiration | No | No | Yes | No |
+
+## Authentication Methods
+
+<AccordionGroup>
+  <Accordion title="OAuth 2.0 (Box, Dropbox, Google Drive, OneDrive)">
+    Most enterprise platforms use OAuth 2.0 for secure authentication:
+    1. Register your application
+    2. Obtain client credentials
+    3. Implement OAuth flow
+    4. Use access tokens for API calls
+  </Accordion>
+  
+  <Accordion title="API Key (Filestack, Imgbb, Pinata)">
+    Simple API key authentication:
+    1. Sign up for an account
+    2. Generate API key from dashboard
+    3. Include key in request headers or parameters
+  </Accordion>
+  
+  <Accordion title="No Authentication (File.io, AnonFiles)">
+    Anonymous services require no authentication:
+    - Upload directly without registration
+    - Receive unique URL for file access
+    - Files may expire after certain period
+  </Accordion>
+</AccordionGroup>
+
+## Getting Started
+
+<Steps>
+  <Step title="Select Your Platform">
+    Choose based on your needs:
+    - **Enterprise apps**: Box, Dropbox, Google Drive
+    - **Quick prototypes**: File.io, Pantry
+    - **Image hosting**: Imgbb, Gyazo
+    - **Decentralized**: Storj, Web3 Storage
+  </Step>
+  
+  <Step title="Create Account & Get Credentials">
+    Sign up and obtain necessary authentication credentials (OAuth tokens or API keys)
+  </Step>
+  
+  <Step title="Read API Documentation">
+    Each platform has unique endpoints and features. Review the official documentation.
+  </Step>
+  
+  <Step title="Implement File Operations">
+    Start with basic operations:
+    - Upload files
+    - Download files
+    - List files
+    - Delete files
+    - Share files
+  </Step>
+</Steps>
+
+<Note>
+  **Storage Limits**: Pay attention to storage quotas and file size limits, especially on free tiers.
+</Note>
+
+<Tip>
+  For production applications, implement proper error handling and retry logic for upload/download operations.
+</Tip>
+
+## Advanced Features
+
+### Webhooks & Notifications
+Platforms like **Box** and **Dropbox** support webhooks to notify your application of file changes:
+- File uploaded
+- File modified
+- File deleted
+- Folder shared
+
+### File Permissions & Sharing
+Manage access control with granular permissions:
+- Public links
+- Password protection
+- Expiration dates
+- View-only vs. edit access
+
+### Metadata & Search
+Enhanced file organization:
+- Custom metadata
+- Full-text search
+- Tags and labels
+- Version history

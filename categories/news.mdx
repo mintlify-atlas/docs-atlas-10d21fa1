@@ -1,0 +1,152 @@
+---
+title: 'News APIs'
+description: 'Access breaking news, headlines, and articles from global news sources'
+---
+
+# News APIs
+
+Stay informed with real-time access to news articles, headlines, and breaking news from thousands of sources worldwide. Perfect for building news aggregators, content curation tools, and media monitoring applications.
+
+## Available APIs
+
+| API | Description | Auth | HTTPS | CORS |
+|-----|-------------|------|-------|------|
+| [apilayer mediastack](https://mediastack.com/) | Free, Simple REST API for Live News & Blog Articles | `apiKey` | Yes | Unknown |
+| [Associated Press](https://developer.ap.org/) | Search for news and metadata from Associated Press | `apiKey` | Yes | Unknown |
+| [Chronicling America](http://chroniclingamerica.loc.gov/about/api/) | Provides access to millions of pages of historic US newspapers from the Library of Congress | No | No | Unknown |
+| [Currents](https://currentsapi.services/) | Latest news published in various news sources, blogs and forums | `apiKey` | Yes | Yes |
+| [Feedbin](https://github.com/feedbin/feedbin-api) | RSS reader | `OAuth` | Yes | Unknown |
+| [GNews](https://gnews.io/) | Search for news from various sources | `apiKey` | Yes | Yes |
+| [Graphs for Coronavirus](https://corona.dnsforfamily.com/api.txt) | Each Country separately and Worldwide Graphs for Coronavirus. Daily updates | No | Yes | Yes |
+| [Inshorts News](https://github.com/cyberboysumanjay/Inshorts-News-API) | Provides news from inshorts | No | Yes | Unknown |
+| [MarketAux](https://www.marketaux.com/) | Live stock market news with tagged tickers + sentiment and stats JSON API | `apiKey` | Yes | Yes |
+| [New York Times](https://developer.nytimes.com/) | The New York Times Developer Network | `apiKey` | Yes | Unknown |
+| [News](https://newsapi.org/) | Headlines currently published on a range of news sources and blogs | `apiKey` | Yes | Unknown |
+| [NewsData](https://newsdata.io/docs) | News data API for live-breaking news and headlines from reputed news sources | `apiKey` | Yes | Unknown |
+| [NewsX](https://rapidapi.com/machaao-inc-machaao-inc-default/api/newsx/) | Get or Search Latest Breaking News with ML Powered Summaries | `apiKey` | Yes | Unknown |
+| [NPR One](http://dev.npr.org/api/) | Personalized news listening experience from NPR | `OAuth` | Yes | Unknown |
+| [Spaceflight News](https://spaceflightnewsapi.net) | Spaceflight related news | No | Yes | Yes |
+| [The Guardian](http://open-platform.theguardian.com/) | Access all the content the Guardian creates, categorised by tags and section | `apiKey` | Yes | Unknown |
+| [The Old Reader](https://github.com/theoldreader/api) | RSS reader | `apiKey` | Yes | Unknown |
+| [TheNews](https://www.thenewsapi.com/) | Aggregated headlines, top story and live news JSON API | `apiKey` | Yes | Yes |
+| [Trove](https://trove.nla.gov.au/about/create-something/using-api) | Search through the National Library of Australia collection of 1000s of digitised newspapers | `apiKey` | Yes | Unknown |
+
+## Features
+
+<CardGroup cols={2}>
+  <Card title="Breaking News" icon="newspaper">
+    Real-time access to breaking news and latest headlines
+  </Card>
+  <Card title="Multi-Source" icon="globe">
+    Aggregate news from thousands of publishers worldwide
+  </Card>
+  <Card title="Search & Filter" icon="magnifying-glass">
+    Search by keywords, categories, sources, and date ranges
+  </Card>
+  <Card title="Historical Archives" icon="clock-rotate-left">
+    Access historical news articles and archives
+  </Card>
+</CardGroup>
+
+## Use Cases
+
+### News Aggregation
+Build comprehensive news platforms that pull content from multiple sources:
+
+- Display trending headlines
+- Categorize by topic (business, technology, sports, etc.)
+- Personalize news feeds based on user interests
+- Create topic-specific news apps
+
+### Content Curation
+Automate content discovery for:
+
+- Research and analysis
+- Competitive intelligence
+- Brand monitoring
+- Market research
+
+### Media Monitoring
+Track mentions and coverage of:
+
+- Your brand or company
+- Competitors
+- Industry trends
+- Specific topics or keywords
+
+## Popular News Sources
+
+Most news APIs provide access to major publishers including:
+
+- Associated Press
+- Reuters
+- The New York Times
+- The Guardian
+- BBC News
+- CNN
+- Bloomberg
+- TechCrunch
+- And thousands more
+
+## Search Capabilities
+
+News APIs typically support:
+
+- **Keyword Search**: Find articles containing specific terms
+- **Category Filtering**: Filter by business, technology, sports, entertainment, etc.
+- **Source Filtering**: Select specific news outlets
+- **Date Range**: Search within specific time periods
+- **Language**: Filter by article language
+- **Country**: Filter by country of publication
+
+## Response Data
+
+Typical article data includes:
+
+- Headline/Title
+- Article description/summary
+- Full content (when available)
+- Publication date and time
+- Author information
+- Source/Publisher
+- Article URL
+- Category/Tags
+- Images
+
+## Authentication & Pricing
+
+<Info>
+Most news APIs require an API key for authentication. Many offer free tiers with limitations:
+
+- **Free Tier**: 100-1,000 requests per day
+- **Paid Plans**: Higher limits, more sources, and advanced features
+- **Enterprise**: Custom solutions for high-volume applications
+</Info>
+
+## Rate Limits
+
+Be mindful of rate limits:
+
+- Free tiers: Typically 100-500 requests/day
+- Implement caching to reduce API calls
+- Cache articles for a reasonable period
+- Use webhooks when available for real-time updates
+
+## Best Practices
+
+<Tip>
+Cache news articles to minimize API calls and improve application performance. News content doesn't change once published.
+</Tip>
+
+<Warning>
+Always comply with copyright and attribution requirements. Display source information and link back to original articles.
+</Warning>
+
+## Getting Started
+
+1. Choose a news API based on your needs (sources, coverage, pricing)
+2. Register for an API key
+3. Review documentation for endpoints and parameters
+4. Implement search and filtering logic
+5. Display articles with proper attribution
+6. Monitor usage to stay within rate limits

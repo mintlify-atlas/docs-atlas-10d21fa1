@@ -1,0 +1,89 @@
+---
+title: 'Continuous Integration APIs'
+description: 'CI/CD platform APIs for automating software development pipelines'
+icon: 'gears'
+---
+
+Integrate with popular CI/CD platforms to automate your build, test, and deployment workflows.
+
+## Available Continuous Integration APIs
+
+| API | Description | Auth | HTTPS | CORS |
+|:---|:---|:---|:---|:---|
+| [Azure DevOps Health](https://docs.microsoft.com/en-us/rest/api/resourcehealth) | Resource health helps you diagnose and get support when an Azure issue impacts your resources | `apiKey` | No | No |
+| [Bitrise](https://api-docs.bitrise.io/) | Build tool and processes integrations to create efficient development pipelines | `apiKey` | Yes | Unknown |
+| [Buddy](https://buddy.works/docs/api/getting-started/overview) | The fastest continuous integration and continuous delivery platform | `OAuth` | Yes | Unknown |
+| [CircleCI](https://circleci.com/docs/api/v1-reference/) | Automate the software development process using continuous integration and continuous delivery | `apiKey` | Yes | Unknown |
+| [Codeship](https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/) | Codeship is a Continuous Integration Platform in the cloud | `apiKey` | Yes | Unknown |
+| [Travis CI](https://docs.travis-ci.com/api/) | Sync your GitHub projects with Travis CI to test your code in minutes | `apiKey` | Yes | Unknown |
+
+## Platform Overview
+
+<CardGroup cols={2}>
+  <Card title="CircleCI" icon="circle" href="https://circleci.com/docs/api/v1-reference/">
+    Cloud-based CI/CD with excellent Docker support and fast build times
+  </Card>
+  <Card title="Travis CI" icon="travis" href="https://docs.travis-ci.com/api/">
+    Popular open-source CI platform with seamless GitHub integration
+  </Card>
+  <Card title="Bitrise" icon="mobile" href="https://api-docs.bitrise.io/">
+    Mobile-first CI/CD platform for iOS and Android development
+  </Card>
+  <Card title="Buddy" icon="rocket" href="https://buddy.works/docs/api/getting-started/overview">
+    Fast CI/CD with delivery pipelines that can be set up in minutes
+  </Card>
+</CardGroup>
+
+## Key Features
+
+### Automated Testing
+All platforms support automated testing workflows:
+- Unit tests
+- Integration tests
+- End-to-end tests
+- Code coverage reporting
+
+### Build Automation
+- Automated builds on every commit
+- Parallel job execution
+- Caching for faster builds
+- Custom build environments
+
+### Deployment Integration
+- Deploy to cloud platforms (AWS, Azure, GCP)
+- Container registry integration
+- Kubernetes deployment
+- Custom deployment scripts
+
+## Getting Started
+
+<Steps>
+  <Step title="Choose Your Platform">
+    Select a CI/CD platform based on your project requirements and tech stack
+  </Step>
+  <Step title="Get API Credentials">
+    Sign up and generate API tokens from your platform's settings
+  </Step>
+  <Step title="Configure Your Pipeline">
+    Set up your build configuration file (e.g., `.circleci/config.yml`, `.travis.yml`)
+  </Step>
+  <Step title="Integrate with API">
+    Use the platform's API to trigger builds, check status, and manage workflows
+  </Step>
+</Steps>
+
+<Warning>
+  Always store API tokens securely and never commit them to your repository. Use environment variables or secret management tools.
+</Warning>
+
+## Common Use Cases
+
+- **Build Status Monitoring**: Query build status and display it on dashboards
+- **Automated Deployments**: Trigger deployments based on successful builds
+- **Pipeline Management**: Create and manage build pipelines programmatically
+- **Webhook Integration**: Set up webhooks for build notifications
+- **Analytics**: Gather build metrics and performance data
+
+<Tip>
+  Most CI/CD platforms offer free tiers for open-source projects and small teams.
+</Tip>

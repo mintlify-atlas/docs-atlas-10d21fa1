@@ -1,0 +1,99 @@
+---
+title: 'Email APIs'
+description: 'Email validation, verification, and messaging APIs for developers'
+---
+
+# Email APIs
+
+Powerful email APIs for validation, verification, temporary email services, and transactional messaging. Build robust email functionality into your applications with these reliable services.
+
+## Available APIs
+
+| API | Description | Auth | HTTPS | CORS |
+|-----|-------------|------|-------|------|
+| [apilayer mailboxlayer](https://mailboxlayer.com) | Email address validation | `apiKey` | Yes | Unknown |
+| [Email Validation](https://www.abstractapi.com/email-verification-validation-api) | Validate email addresses for deliverability and spam | `apiKey` | Yes | Yes |
+| [Cloudmersive Validate](https://cloudmersive.com/validate-api) | Validate email addresses, phone numbers, VAT numbers and domain names | `apiKey` | Yes | Yes |
+| [Disify](https://www.disify.com/) | Validate and detect disposable and temporary email addresses | No | Yes | Yes |
+| [DropMail](https://dropmail.me/api/#live-demo) | GraphQL API for creating and managing ephemeral e-mail inboxes | No | Yes | Unknown |
+| [EVA](https://eva.pingutil.com/) | Validate email addresses | No | Yes | Yes |
+| [Guerrilla Mail](https://www.guerrillamail.com/GuerrillaMailAPI.html) | Disposable temporary Email addresses | No | Yes | Unknown |
+| [ImprovMX](https://improvmx.com/api) | API for free email forwarding service | `apiKey` | Yes | Unknown |
+| [Kickbox](https://open.kickbox.com/) | Email verification API | No | Yes | Yes |
+| [mail.gw](https://docs.mail.gw) | 10 Minute Mail | No | Yes | Yes |
+| [mail.tm](https://docs.mail.tm) | Temporary Email Service | No | Yes | Yes |
+| [MailboxValidator](https://www.mailboxvalidator.com/api-email-free) | Validate email address to improve deliverability | `apiKey` | Yes | Unknown |
+| [MailCheck.ai](https://www.mailcheck.ai/#documentation) | Prevent users to sign up with temporary email addresses | No | Yes | Unknown |
+| [Mailtrap](https://mailtrap.docs.apiary.io/#) | A service for the safe testing of emails sent from the development and staging environments | `apiKey` | Yes | Unknown |
+| [Sendgrid](https://docs.sendgrid.com/api-reference/) | A cloud-based SMTP provider that allows you to send emails without having to maintain email servers | `apiKey` | Yes | Unknown |
+| [Sendinblue](https://developers.sendinblue.com/docs) | A service that provides solutions relating to marketing and/or transactional email and/or SMS | `apiKey` | Yes | Unknown |
+| [Verifier](https://verifier.meetchopra.com/docs#/) | Verifies that a given email is real | `apiKey` | Yes | Yes |
+
+## API Categories
+
+<CardGroup cols={2}>
+  <Card title="Email Validation" icon="check-circle">
+    Verify email addresses are valid and deliverable before sending
+  </Card>
+  <Card title="Temporary Email" icon="clock">
+    Create disposable email addresses for testing and privacy
+  </Card>
+  <Card title="Email Sending" icon="paper-plane">
+    Send transactional and marketing emails at scale
+  </Card>
+  <Card title="Email Forwarding" icon="arrow-right">
+    Forward emails from custom domains to your inbox
+  </Card>
+</CardGroup>
+
+## Common Use Cases
+
+### Email Validation
+Prevent fake signups and improve deliverability by validating email addresses before adding them to your database:
+
+- Check syntax and format
+- Verify domain exists and has valid MX records
+- Detect disposable/temporary email providers
+- Reduce bounce rates
+
+### Transactional Email
+Send reliable transactional emails for:
+
+- User registration confirmations
+- Password resets
+- Order confirmations
+- Shipping notifications
+- Account alerts
+
+### Testing & Development
+Use temporary email services to:
+
+- Test email functionality without spam
+- Create test accounts
+- Verify email flows in staging environments
+
+## Best Practices
+
+<Warning>
+Always validate email addresses on the server side, not just client side, to prevent malicious input.
+</Warning>
+
+<Tip>
+Combine multiple validation checks (syntax, domain, disposable detection) for the most robust email verification.
+</Tip>
+
+## Authentication
+
+Most email APIs require authentication:
+
+- **API Key**: Most common method - include in headers or query parameters
+- **No Auth**: Some validation and temporary email services are freely accessible
+
+## Rate Limits
+
+Be aware that many email APIs have rate limits:
+
+- Free tiers typically allow 100-1,000 requests per month
+- Paid plans offer higher limits and additional features
+- Implement caching to reduce API calls
+- Queue emails during high-volume periods
